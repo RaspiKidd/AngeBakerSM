@@ -169,7 +169,7 @@ const navigation = [
   { name: 'About', href: '/about' },
   { name: 'Services', href: '/services' },
   { name: 'Contact Me', href: '/contact' },
-  { name: 'Book a Call', href: 'https://calendly.com/angebakersmc/30min', target: '_blank', },
+  { name: 'Book a Call', href: 'https://calendly.com/angebakersmc/chat', target: '_blank', },
 ]
 
 const mobileMenuOpen = ref(false)
