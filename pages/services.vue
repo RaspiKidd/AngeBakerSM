@@ -34,7 +34,7 @@
               </li>
             </ul>
           </div>
-          <a href="https://calendly.com/angebakersmc/30min" target="_blank" class="mt-6 block w-full rounded-md px-3 py-2 text-center text-sm/12 font-bold text-lime-300 ring-1 ring-pink-200 ring-inset bg-pink-500">
+          <a href="https://calendly.com/angebakersmc/chat" target="_blank" class="mt-6 block w-full rounded-md px-3 py-2 text-center text-sm/12 font-bold text-lime-300 ring-1 ring-pink-200 ring-inset bg-pink-500">
             Let's Chat
           </a>
         </div>
