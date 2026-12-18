@@ -7,39 +7,38 @@
           <figure class="mt-10 flex flex-auto flex-col justify-between">
             <blockquote class="text-lg/8 text-white">
                 <div class="font-semibold text-pink-500">
-                    Brand Identity Client
-                </div>
+                   Digtial System & Monthly Mentoring
+                </div> 
                 <p class="mt-4">
-                    “Working with Ange has been brilliant!
+                    “I just have to shout out my social media girl Ange because she has genuinely transformed 
+                    the way I approach social media.
                 </p>
                 <p class="mt-4">
-                    Using her years of expertise in social media, she worked with me to understand my branding 
-                    concept and crafted a logo and assets that really capture my ideas. Ange created a great set 
-                    of templates to use and gave lots of helpful tips on what works well visually on social media.
+                    She has taken the time to properly explain how everything works, from content ideas and 
+                    planning to posting and engagement and she does it all with so much patience! Especially 
+                    during my many tech "oops" moments. Nothing ever feels rushed or silly to ask which has 
+                    made such a difference for my confidence.
                 </p>
                 <p class="mt-4">
-                    Her advise on the correct colour palette to use for both graphics and wording was invaluable,
-                    providing me with a great guide to refer to.
+                    Angie is incredibly flexible and always open to my sometimes weird creative ideas, helping 
+                    me shape them into content that actually feels like me and works for my business. With her 
+                    support I have gone from being genuinely phobic about content, to actually enjoying the process 
+                    of thinking it through creating it and sharing it.
                 </p>
                 <p class="mt-4">
-                    Having regular sessions with Ange has been so helpful, her enthusiasm and passion for working 
-                    with clients shine through. Her sessions are informative, helpful and fun! It is great to 
-                    share my ideas and see them transform into something tangible that I can use in my business.
-                </p>
-                <p class="mt-4">
-                    Working with Ange has made me feel more confident in how I present my business on social media
-                    and across every part of my brand. I intend to continue having sessions with Ange as her expertise
-                    is invaluable! I highly recommend Ange and her fantastic services!"
+                    If you are someone who feels overwhelmed by social media but wants to show up in a way that feels 
+                    authentic, supportive and creative I could not recommend Ange more. She is knowledgeable, encouraging 
+                    and just an all round brilliant human."
                 </p>
             </blockquote>
             <figcaption class="mt-8 flex items-center gap-x-6">
               <!--<img class="size-14 rounded-full bg-gray-50" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />-->
               <div class="text-base">
                 <div class="font-semibold text-lime-300">
-                    Hannah Metcalf
+                    Claire Noble
                 </div>
                 <div class="mt-1 text-pink-500">
-                    Spanner Media, Small Business Advisor
+                    Noble Nails
                 </div>
               </div>
             </figcaption>
@@ -120,6 +119,49 @@
                 </div>
                 <div class="mt-1 text-pink-500">
                     AirBnB Owner
+                </div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="flex flex-col pb-10 sm:pb-16 lg:pr-8 lg:pb-0 xl:pr-20">
+          <!--<img class="h-12 self-start" src="https://tailwindcss.com/plus-assets/img/logos/tuple-logo-gray-900.svg" alt="" /> -->
+          <figure class="mt-10 flex flex-auto flex-col justify-between">
+            <blockquote class="text-lg/8 text-white">
+                <div class="font-semibold text-pink-500">
+                    Brand Identity Client
+                </div>
+                <p class="mt-4">
+                    “Working with Ange has been brilliant!
+                </p>
+                <p class="mt-4">
+                    Using her years of expertise in social media, she worked with me to understand my branding 
+                    concept and crafted a logo and assets that really capture my ideas. Ange created a great set 
+                    of templates to use and gave lots of helpful tips on what works well visually on social media.
+                </p>
+                <p class="mt-4">
+                    Her advise on the correct colour palette to use for both graphics and wording was invaluable,
+                    providing me with a great guide to refer to.
+                </p>
+                <p class="mt-4">
+                    Having regular sessions with Ange has been so helpful, her enthusiasm and passion for working 
+                    with clients shine through. Her sessions are informative, helpful and fun! It is great to 
+                    share my ideas and see them transform into something tangible that I can use in my business.
+                </p>
+                <p class="mt-4">
+                    Working with Ange has made me feel more confident in how I present my business on social media
+                    and across every part of my brand. I intend to continue having sessions with Ange as her expertise
+                    is invaluable! I highly recommend Ange and her fantastic services!"
+                </p>
+            </blockquote>
+            <figcaption class="mt-8 flex items-center gap-x-6">
+              <!--<img class="size-14 rounded-full bg-gray-50" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" />-->
+              <div class="text-base">
+                <div class="font-semibold text-lime-300">
+                    Hannah Metcalf
+                </div>
+                <div class="mt-1 text-pink-500">
+                    Spanner Media, Small Business Advisor
                 </div>
               </div>
             </figcaption>
